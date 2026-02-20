@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" type="text/css" href="../syupure/css/slick.css"/>
+        <link rel="stylesheet" type="text/css" href="../syupure/css/slick-theme.css"/>
+        <link rel="stylesheet" type="text/css" href="../syupure/js/slick.min.js"/>
+        <link rel="stylesheet" href="../syupure/css/style.css">
+        <title>栄寿司</title>
+    </head>
+<body class="sub-page">
+  <header class="site-header header-active">  <div class="header-inner">
+    <nav class="header-nav">
+      <ul>
+        <li><a href="index.html">ホーム</a></li>
+        <li><a href="menu.html"class="current">お品書き</a></li>
+        <li><a href="course.html">コースについて</a></li>
+        <li><a href="room.html">お席について</a></li>
+        <li><a href="question.html">よくあるご質問</a></li>
+      </ul>
+    </nav>
+  </div>
+  <div class="header-right">
+    <p class="tel">TEL: 080-1094-0543</p>
+<a href="index.html#store-info" class="store-btn">店舗情報</a>
+  </div>
+</header>
+
+
+<section class="shun">
+<div class="season-section">
+    <div class="season-inner">
+
+        <div class="season-logo">
+            <img src="img/syun_logo3.png" alt="旬のロゴ">
+        </div>
+
+        <div class="season-text">
+            <p>
+                この時期限定の旬な食材を<br>
+                職人の技で丁寧に仕上げました。<br>
+                季節の香りを感じる逸品をお楽しみください。
+            </p>
+        </div>
+
+    </div>
+</div>
+<div class="shun-area">
+
+    <div class="shun-card">
+        <img src="img/sanmakimo.png" alt="">
+        <div class="shun-text">
+            <h3>秋刀魚の肝醤油焼き</h3>
+            <p class="shun-desc">
+                季節のサンマの肝を<br>
+                醬油漬けにし、身に塗り焼くことで<br>
+                旨味あふれる焼き秋刀魚にしました。
+            </p>
+            <p class="shun-price">900円</p>
+        </div>
+    </div>
+
+    <div class="shun-card">
+        <img src="img/sanmasio.png" alt="">
+        <div class="shun-text">
+            <h3>秋刀魚の塩焼き</h3>
+            <p class="shun-desc">
+                季節のサンマを<br>
+                一匹そのまま塩焼きにしました。<br>
+                
+            </p>
+            <p class="shun-price">900円</p>
+        </div>
+    </div>
+
+</div>
+</section>
+
+<section class="sushi-area">
+  <div class="sushi-bg"></div>
+
+  <div class="sushi-container">
+
+    <!-- 横書きタイトル -->
+    <h2 class="sushi-title">握り</h2>
+
+    <!-- 上段：左縦書き / 右画像 -->
+    <div class="sushi-top">
+      <div class="sushi-left">
+        <p class="vertical sushi-name">おまかせにぎり</p>
+        <p class="vertical sushi-price">4200円</p>
+      </div>
+
+      <div class="sushi-main-img">
+        <img src="img/sushi_photo5.png" alt="">
+      </div>
+    </div>
+
+    <!-- 説明 -->
+    <p class="sushi-desc">
+      大将が握る、お任せ握り9貫のセットです。<br>その時の旬に合わせてネタが変わります。お好み等ございましたら、ご注文の際に店員にお申し付けください。
+    </p>
+
+  </div>
+</section>
+<section class="sushi-gallery">
+
+  <!-- 左：大きいメイン画像 -->
+  <div class="gallery-main">
+    <img id="mainImage" src="img/maguro.png" alt="">
+  </div>
+
+  <!-- 右：4つのサムネイル -->
+  <div class="gallery-thumbs">
+    <img src="img/sushi_photo1.png" class="thumb active" onclick="changeImage(this)">
+    <img src="img/sushi_photo2.png" class="thumb" onclick="changeImage(this)">
+    <img src="img/sushi_photo3.png" class="thumb" onclick="changeImage(this)">
+    <img src="img/sushi_photo4.png" class="thumb" onclick="changeImage(this)">
+  </div>
+
+</section>
+
+<section class="sushi-area">
+  <div class="sushi-bg"></div>
+
+  <div class="sushi-container">
+
+    <!-- 横書きタイトル -->
+    <h2 class="sushi-title">刺身</h2>
+
+    <!-- 上段：左縦書き / 右画像 -->
+    <div class="sushi-top">
+      <div class="sushi-left">
+        <p class="vertical sushi-name">刺身盛り合わせ</p>
+        <p class="vertical sushi-price">〇〇円</p>
+      </div>
+
+      <div class="sushi-main-img">
+        <img src="img/img6.png" alt="">
+      </div>
+    </div>
+
+    <!-- 説明 -->
+    <p class="sushi-desc">
+      刺身の盛り合わせです。その時の旬に合わせて白身魚や光物が変わります。お好み等ございましたら店員にお申し付けください。
+    </p>
+
+  </div>
+</section>
+
+<section class="menu-grid-area">
+
+  <h2 class="menu-title">刺身一覧</h2>
+
+  <div class="menu-grid">
+
+    <div class="menu-card">
+      <img src="img/sasimi.png" class="menu-img" alt="">
+      <p class="menu-name">カツオ刺</p>
+    </div>
+
+    <div class="menu-card">
+      <img src="img/sasimi1.jpg" class="menu-img" alt="">
+      <p class="menu-name">車エビ刺</p>
+    </div>
+
+    <div class="menu-card">
+      <img src="img/sasimi2.png" class="menu-img" alt="">
+      <p class="menu-name">貝刺</p>
+    </div>
+
+
+  </div>
+
+</section>
+
+<section class="sushi-area">
+  <div class="sushi-bg"></div>
+
+  <div class="sushi-container">
+
+    <!-- 横書きタイトル -->
+    <h2 class="sushi-title">揚げ物・焼き物</h2>
+
+    <!-- 上段：左縦書き / 右画像 -->
+    <div class="sushi-top">
+      <div class="sushi-left">
+        <p class="vertical sushi-name">エビの塩焼き</p>
+        <p class="vertical sushi-price">500円</p>
+      </div>
+
+      <div class="sushi-main-img">
+        <img src="img/ebi2.png" alt="">
+      </div>
+    </div>
+
+    <!-- 説明 -->
+    <p class="sushi-desc">
+      カニが入ったクリームのコロッケです。栄寿司女将の自家製のコロッケで、おつまみに迷ったらこちらがおすすめです。
+    </p>
+
+  </div>
+</section>
+<section class="menu-grid-area">
+
+  <h2 class="menu-title">おつまみ</h2>
+
+  <div class="menu-grid">
+
+    <div class="menu-card">
+      <img src="img/shirako.png" class="menu-img" alt="">
+      <p class="menu-name">白子の天ぷら</p>
+      <p class="menu-price">600円</p>
+    </div>
+
+    <div class="menu-card">
+      <img src="img/food7.png" class="menu-img" alt="">
+      <p class="menu-name">太刀魚塩焼き</p>
+      <p class="menu-price">700円</p>
+    </div>
+
+    <div class="menu-card">
+      <img src="img/course3.png" class="menu-img" alt="">
+      <p class="menu-name">キンキのしょうゆ焼き</p>
+      <p class="menu-price">700円</p>
+    </div>
+
+
+  </div>
+
+</section>
+
+<footer class="footer">
+  <div class="footer-inner">
+
+    <!-- 左：ロゴ -->
+    <div class="footer-logo">
+      <img src="img/footer_logo.png" alt="栄寿司">
+    </div>
+
+    <!-- 中央：店舗情報 -->
+    <div class="footer-info">
+      <p class="footer-title">ご予約・お問合せ</p>
+
+      <p class="footer-tel">
+        <img src="img/tel.png" alt="電話" class="tel-icon">
+        <span class="tel-number">080-1094-0543</span>
+      </p>
+
+      <p class="footer-note">
+        ※営業中はお電話に出られない場合がございます。ご了承ください。
+      </p>
+
+      <p class="footer-address">
+        〒320-0806<br>
+        栃木県宇都宮市中央5-16-36
+      </p>
+
+      <p class="footer-time">
+        営業　18:00〜23:00
+      </p>
+    </div>
+
+    <!-- 右：縦メニュー -->
+    <nav class="footer-nav">
+      <ul>
+        <li><a href="../syupure/index.html">ホーム</a></li>
+        <li><a href="../syupure/menu.html">お品書き</a></li>
+        <li><a href="../syupure/course.html">コースについて</a></li>
+        <li><a href="#">お問い合わせ</a></li>
+        <li><a href="../syupure/room.html">お席について</a></li>
+      </ul>
+    </nav>
+
+  </div>
+  </div>
+</footer>
+
+        <script src="js/sprict.js"></script>
+    </body>
+</html>
